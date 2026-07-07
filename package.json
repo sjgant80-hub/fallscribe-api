@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/fallscribe-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for fallscribe · ◊ FallScribe · sovereign meeting-notes engine · browser MediaRecorder + Web Speech + WebLLM · obsoletes Granola for £0 · single-file · MIT · forever",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallscribe-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
